@@ -10,7 +10,7 @@ from PySide6.QtWidgets import (
     QLineEdit, QPushButton, QMessageBox, QFormLayout
 )
 
-SERVER_URL = "http://127.0.0.1:5000"
+from settings import SERVER_URL
 
 
 def get_device_id():
